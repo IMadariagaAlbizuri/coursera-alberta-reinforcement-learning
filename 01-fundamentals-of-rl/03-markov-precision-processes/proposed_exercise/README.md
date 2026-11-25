@@ -2,7 +2,7 @@
 ## Reinforcement Learning – Chapter 3: Finite Markov Decision Processes
 
 <p align="center">
-  <img src="images/gridworld.png" alt="The Lost Robot - GridWorld" width="350">
+  <img src="gridworld.png" alt="The Lost Robot - GridWorld" width="350">
 </p>
 
 ### 1. Introduction

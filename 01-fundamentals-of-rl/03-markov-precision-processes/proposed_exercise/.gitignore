@@ -22,6 +22,7 @@ desktop.ini
 
 # Generated plots
 images
+!images/gridworld.png
 
 # Temporary files
 *.log

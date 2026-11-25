@@ -2,7 +2,7 @@
 ## Reinforcement Learning – Chapter 2: Multi-Armed Bandits
 
 <p align="center">
-  <img src="images/arcade.png" alt="The Ultimate Arcade Manager" width="350">
+  <img src="arcade.png" alt="The Ultimate Arcade Manager" width="350">
 </p>
 
 ### 1. Introduction
